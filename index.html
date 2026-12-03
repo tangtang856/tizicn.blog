@@ -102,36 +102,27 @@
           </p>
         </div>
 
-        <aside class="workbench-box" aria-label="核心推荐速查面板">
-          <div class="workbench-head">
-            <span>2026 站内核心选型速查</span>
-            <a href="ranking/overall/index.html">全部 14 家 →</a>
+        <aside class="globe-panel" aria-label="全球机场节点动态拓扑图">
+          <div class="globe-head">
+            <span><span class="globe-live-dot" aria-hidden="true"></span>全球机场节点路由拓扑（可拖拽 / 点击节点）</span>
+            <a href="ranking/overall/index.html">14 家品牌 →</a>
           </div>
-          <div class="workbench-row">
-            <div>
-              <div><span class="workbench-rank">#1</span><strong><a href="review/breezenet/index.html">微风网络 Breezenet</a></strong> <span class="badge badge-editorial">券 weifeng90</span></div>
-              <div class="workbench-sub">IEPL/IPLC · ¥8/200GB 起 · VLESS/SS/Trojan · 4–6 台</div>
-            </div>
-            <a class="btn btn-primary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="nofollow sponsored noopener noreferrer">官网</a>
+          <div class="globe-stage">
+            <canvas id="node-globe" aria-label="交互式 3D 全球 VPN 机场节点分布地球模型"></canvas>
           </div>
-          <div class="workbench-row">
-            <div>
-              <div><span class="workbench-rank">#2</span><strong><a href="review/muguang/index.html">暮光网络</a></strong></div>
-              <div class="workbench-sub">IEPL/IPLC · ¥20/120GB 起 · VLESS/SS · 4–6 台</div>
-            </div>
-            <a class="btn btn-secondary btn-sm" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="nofollow sponsored noopener noreferrer">官网</a>
+          <div class="globe-hud">
+            <div class="globe-hud-title" id="globe-hud-title">香港 HKG · 低延迟亚太主力 · 办公与流媒体通用首选</div>
+            <div class="globe-hud-meta" id="globe-hud-meta">14 家机场全覆盖 · 支持 IEPL/IPLC 与优化中转</div>
           </div>
-          <div class="workbench-row">
-            <div>
-              <div><span class="workbench-rank">#3</span><strong><a href="review/feimaoyun/index.html">飞猫云</a></strong> <span class="badge badge-editorial">券 flycat888</span></div>
-              <div class="workbench-sub">专线+中转 · 月付 ¥16/350GB (年折 ¥7 起) · 4–6 台</div>
-            </div>
-            <a class="btn btn-secondary btn-sm" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="nofollow sponsored noopener noreferrer">官网</a>
-          </div>
-          <div style="margin-top:0.8rem;padding-top:0.65rem;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:0.4rem;">
-            <a class="badge badge-official" href="ranking/budget/index.html">月付 ¥4.9 起低预算榜</a>
-            <a class="badge badge-neutral" href="review/feiv/index.html">飞V ¥29 不限时包</a>
-            <a class="badge badge-neutral" href="review/yinxingren/index.html">隐形人 5–8 台设备</a>
+          <div class="globe-chips" role="group" aria-label="切换关注区域节点">
+            <button type="button" class="globe-chip is-active" data-node="HK">香港 HKG</button>
+            <button type="button" class="globe-chip" data-node="JP">日本 NRT</button>
+            <button type="button" class="globe-chip" data-node="SG">新加坡 SIN</button>
+            <button type="button" class="globe-chip" data-node="TW">台湾 TPE</button>
+            <button type="button" class="globe-chip" data-node="KR">韩国 ICN</button>
+            <button type="button" class="globe-chip" data-node="US">美国 LAX</button>
+            <button type="button" class="globe-chip" data-node="DE">德国 FRA</button>
+            <button type="button" class="globe-chip" data-node="UK">英国 LHR</button>
           </div>
         </aside>
       </div>
@@ -606,6 +597,7 @@
 
   <script src="js/search-data.js"></script>
   <script src="js/search.js"></script>
+  <script src="js/globe.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
