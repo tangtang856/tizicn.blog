@@ -49,8 +49,22 @@ function run() {
     }
     const reviewHtml = path.join(distDir, "review", a.slug, "index.html");
     const profileHtml = path.join(distDir, "airport", a.slug, "index.html");
-    if (!fs.existsSync(reviewHtml)) errors.push(`Missing review page for ${a.slug}`);
-    if (!fs.existsSync(profileHtml)) errors.push(`Missing airport profile page for ${a.slug}`);
+    if (!fs.existsSync(reviewHtml)) {
+      errors.push(`Missing review page for ${a.slug}`);
+    } else {
+      const rText = fs.readFileSync(reviewHtml, "utf8");
+      if (!/<meta\s+name="keywords"\s+content="[^"]+"/i.test(rText)) {
+        errors.push(`Review page for ${a.slug} missing <meta name="keywords"> TDK`);
+      }
+    }
+    if (!fs.existsSync(profileHtml)) {
+      errors.push(`Missing airport profile page for ${a.slug}`);
+    } else {
+      const pText = fs.readFileSync(profileHtml, "utf8");
+      if (!/<meta\s+name="keywords"\s+content="[^"]+"/i.test(pText)) {
+        errors.push(`Airport profile page for ${a.slug} missing <meta name="keywords"> TDK`);
+      }
+    }
   }
 
   // 2. Validate HTML content richness & anti-fabrication rules

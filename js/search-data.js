@@ -78,85 +78,85 @@ window.SITE_SEARCH_INDEX = [
     "tag": "工具"
   },
   {
-    "title": "微风网络 Breezenet 独立评测",
+    "title": "微风网络如何？微风网络 Breezenet 套餐价格、流量、节点与测速评测",
     "url": "review/breezenet/index.html",
     "desc": "月付 ¥8 起（200 GB/月）；另有进阶版 ¥18/月（500 GB）",
     "tag": "评测"
   },
   {
-    "title": "暮光网络 独立评测",
+    "title": "暮光网络如何？暮光网络机场套餐价格、流量、节点与测速评测",
     "url": "review/muguang/index.html",
     "desc": "月付 ¥20 起（120 GB/月）；进阶版 ¥38/月（300 GB）",
     "tag": "评测"
   },
   {
-    "title": "飞猫云 独立评测",
+    "title": "飞猫云如何？飞猫云机场套餐价格、流量、节点与测速评测",
     "url": "review/feimaoyun/index.html",
     "desc": "畅享月付 ¥16/月（350 GB）；特惠年付折算约 ¥7/月起（150 GB/月）",
     "tag": "评测"
   },
   {
-    "title": "无忧 独立评测",
+    "title": "无忧如何？无忧机场套餐价格、流量、节点与测速评测",
     "url": "review/wuyou/index.html",
     "desc": "月付 ¥19 起（100 GB/月）；进阶版 ¥36/月（260 GB）",
     "tag": "评测"
   },
   {
-    "title": "灵猫 独立评测",
+    "title": "灵猫如何？灵猫机场套餐价格、流量、节点与测速评测",
     "url": "review/lingmao/index.html",
     "desc": "月付 ¥25 起（150 GB/月）；旗舰版 ¥48/月（350 GB）",
     "tag": "评测"
   },
   {
-    "title": "闪跃 FlashLeap 独立评测",
+    "title": "闪跃 FlashLeap 如何？闪跃机场套餐价格、流量、节点与测速评测",
     "url": "review/flashleap/index.html",
     "desc": "月付 ¥24 起（150 GB/月）；进阶版 ¥46/月（360 GB）",
     "tag": "评测"
   },
   {
-    "title": "萤火虫（Firefly） 独立评测",
+    "title": "萤火虫（Firefly）如何？萤火虫机场套餐价格、流量、节点与测速评测",
     "url": "review/firefly/index.html",
     "desc": "标准月付 ¥16/月（160 GB）；特惠年付折算约 ¥8/月起（60 GB/月）",
     "tag": "评测"
   },
   {
-    "title": "跨界 独立评测",
+    "title": "跨界如何？跨界机场套餐价格、流量、节点与测速评测",
     "url": "review/kuajiecloud/index.html",
     "desc": "月付 ¥20 起（120 GB/月）；旗舰版 ¥42/月（320 GB）",
     "tag": "评测"
   },
   {
-    "title": "隐形人 独立评测",
+    "title": "隐形人如何？隐形人机场套餐价格、流量、节点与测速评测",
     "url": "review/yinxingren/index.html",
     "desc": "月付 ¥24 起（144 GB/月）；主力版 ¥48/月（350 GB）",
     "tag": "评测"
   },
   {
-    "title": "飞V 独立评测",
+    "title": "飞V如何？飞V机场套餐价格、流量、节点与测速评测",
     "url": "review/feiv/index.html",
     "desc": "月付 ¥4.9 起（100 GB/月）；另有不限时套餐 ¥29（200 GB 永久不清零）",
     "tag": "评测"
   },
   {
-    "title": "梯子云 LadderCloud 独立评测",
+    "title": "梯子云 LadderCloud 如何？梯子云机场套餐价格、流量、节点与测速评测",
     "url": "review/laddercloud/index.html",
     "desc": "月付 ¥25 起（125 GB/月）；海量专线版 ¥48/月（350 GB，最高可达 500 GB 方案）",
     "tag": "评测"
   },
   {
-    "title": "浪网 WaveNet 独立评测",
+    "title": "浪网 WaveNet 如何？浪网机场套餐价格、流量、节点与测速评测",
     "url": "review/wavenet/index.html",
     "desc": "月付 ¥30 起（150 GB/月）；旗舰版 ¥58/月（360 GB）",
     "tag": "评测"
   },
   {
-    "title": "灵动云 独立评测",
+    "title": "灵动云如何？灵动云机场套餐价格、流量、节点与测速评测",
     "url": "review/lingdongcloud/index.html",
     "desc": "月付 ¥20 起（100 GB/月）；畅享版 ¥36/月（260 GB）",
     "tag": "评测"
   },
   {
-    "title": "全球云 独立评测",
+    "title": "全球云如何？全球云机场套餐价格、流量、节点与测速评测",
     "url": "review/quanqiuyun/index.html",
     "desc": "月付 ¥20 起（120 GB/月）；海量版 ¥38/月（300 GB）",
     "tag": "评测"
