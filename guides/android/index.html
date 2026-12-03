@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android 安卓机场教程：FlClash 与 CMFA 安装与订阅导入 | TiziCN Blog</title>
+  <meta name="description" content="Android 安卓梯子客户端配置指南：从 GitHub 下载 FlClash 或 ClashMetaForAndroid (CMFA) APK，导入订阅并授予 VPN 权限。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tizicn.blog/guides/android/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Android 安卓机场教程 | TiziCN Blog">
+  <meta property="og:url" content="https://tizicn.blog/guides/android/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizicn.blog/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://tizicn.blog/guides/"},{"@type":"ListItem","position":3,"name":"Android教程","item":"https://tizicn.blog/guides/android/"}]},{"@type":"Article","headline":"Android 使用教程：FlClash 与 ClashMetaForAndroid 配置指南","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Organization","name":"TiziCN Blog"}}]}
+  </script>
+</head>
+<body data-root-prefix="../..">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header"><div class="container header-inner"><a class="site-logo" href="../../index.html"><span class="logo-mark">T</span><span>TiziCN</span><span class="logo-sub">机场节点资讯</span></a><nav class="nav-desktop" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active">使用教程</a><a href="../../blog/index.html">博客文章</a></nav><div class="header-actions"><button type="button" class="btn-icon" id="open-search">搜索</button><button type="button" class="btn-icon menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-mobile">菜单</button></div></div><nav class="nav-mobile" id="nav-mobile"><a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html" class="is-active">使用教程</a><a href="../../blog/index.html">博客文章</a></nav></header>
+  <main id="main-content">
+    <div class="page-head"><div class="container"><nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../../index.html">首页</a></li><li><a href="../index.html">使用教程</a></li><li aria-current="page">Android 教程</li></ol></nav><div class="page-head-inner"><h1>Android 使用教程：FlClash 与 ClashMetaForAndroid 配置指南</h1><p>安卓端均基于开源 Mihomo 内核，支持 SS-2022、Trojan、VLESS 与 Hysteria2 等现代协议。</p><div class="meta-bar"><span>发布/更新日期：2026-12-03</span></div></div></div></div>
+    <div class="container layout-article">
+      <article class="prose">
+        <h2>方案一：FlClash（界面简洁、多端体验统一）</h2>
+        <p><strong>官方 GitHub 仓库：</strong><code>github.com/chen08209/FlClash</code></p>
+        <ol>
+          <li>在 Releases 页面下载安卓安装包：现代手机选 <code>android-arm64-v8a.apk</code>，不确定架构选 <code>universal</code> 版本。</li>
+          <li>打开 FlClash，切到 <strong>“配置”</strong> 页，点击 <strong>“+”</strong> 选择 <strong>URL</strong>，粘贴机场订阅链接并提交。</li>
+          <li>回到 <strong>“仪表盘”</strong> 点击右下角启动开关；首次启动系统会弹出“网络连接请求 / 建立 VPN 连接”，点击允许即可。</li>
+          <li>在 <strong>“代理”</strong> 页面可以查看节点延迟并切换国家节点。</li>
+        </ol>
+
+        <h2>方案二：ClashMetaForAndroid / CMFA</h2>
+        <p><strong>官方 GitHub 仓库：</strong><code>github.com/MetaCubeX/ClashMetaForAndroid</code>（原 Clash for Android 停更后的主流开源接替版）。</p>
+        <ol>
+          <li>下载 <code>cmfa-xxx-universal-release.apk</code> 安装到手机。</li>
+          <li>打开底部/侧边菜单 <strong>“配置” -> “+” -> “从 URL 导入”</strong>，填写配置名称与订阅链接并保存。</li>
+          <li>点击刚导入的配置使其高亮选中，再回到主页点击“已停止”大开关启动代理。</li>
+        </ol>
+
+        <h2>常见安卓问题排查</h2>
+        <p>若锁屏后不久就断连，可在手机系统设置 -> 应用管理中，为 FlClash 或 CMFA 关闭“电池优化”，并允许后台自启动。延伸阅读：<a href="../../glossary/proxy-protocols/index.html">常见协议百科</a>。</p>
+      </article>
+      <aside class="sidebar"><div class="sidebar-box"><h3>其他平台教程</h3><ul class="sidebar-list"><li><a href="../windows/index.html">Windows 教程</a></li><li><a href="../ios/index.html">iOS 小火箭教程</a></li><li><a href="../macos/index.html">macOS 教程</a></li><li><a href="../sing-box/index.html">sing-box 进阶教程</a></li></ul></div></aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div><h3 class="footer-title">TiziCN Blog</h3><p style="font-size:0.875rem;color:#94a3b8;">客观中文机场资料库与教程站。</p></div><div><h3 class="footer-title">导航</h3><ul class="footer-links"><li><a href="../../index.html">首页</a></li><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">排行榜</a></li><li><a href="../../compare/index.html">横向对比</a></li></ul></div><div><h3 class="footer-title">内容</h3><ul class="footer-links"><li><a href="../../review/index.html">独立评测</a></li><li><a href="../../blog/index.html">选型指南</a></li><li><a href="../../glossary/index.html">知识百科</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div><div><h3 class="footer-title">政策</h3><ul class="footer-links"><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../contact/index.html">联系方式</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li></ul></div></div><div class="footer-bottom"><span>© 2026 TiziCN Blog (https://tizicn.blog)</span><span>最后更新：2026-12-03</span></div></div></footer>
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true"><div class="modal-dialog"><div class="modal-head"><input type="search" id="search-input" class="search-input" placeholder="搜索关键词..."><button type="button" class="btn btn-secondary btn-sm" id="close-search">关闭</button></div><div class="search-results" id="search-results"></div></div></div>
+  <script src="../../js/search-data.js"></script><script src="../../js/search.js"></script><script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "host": "tizicn.blog",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "key": "9f4c8a2e7b1d4056a3c9e8d2b6f1047a",
+  "keyLocation": "https://tizicn.blog/9f4c8a2e7b1d4056a3c9e8d2b6f1047a.txt",
+  "maxRetries": 3
+}

@@ -1,0 +1,20 @@
+{
+  "name": "tizicn-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TiziCN Blog (tizicn.blog) - Pure HTML & Native CSS static portal for airport/VPN node guides, transparent rankings, and comparisons.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "audit:seo": "tsx scripts/audit-seo.ts",
+    "audit:links": "tsx scripts/check-links.ts",
+    "audit:content": "tsx scripts/validate-content.ts",
+    "qa": "npm run build && npm run audit:seo && npm run audit:links && npm run audit:content"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

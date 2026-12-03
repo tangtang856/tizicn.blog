@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuromi 库洛米机场评测：SS-2022协议、闲时倍率与套餐整理 | TiziCN Blog</title>
+  <meta name="description" content="Kuromi（库洛米）独立评测：详解 Air/Base/Pro 月付套餐成本、Shadowsocks-2022 与 AnyTLS 协议客户端要求、在线 IP 限制及闲时倍率特征。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tizicn.blog/review/kuromi/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kuromi 库洛米机场评测 | TiziCN Blog">
+  <meta property="og:url" content="https://tizicn.blog/review/kuromi/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://tizicn.blog/" },
+          { "@type": "ListItem", "position": 2, "name": "机场评测", "item": "https://tizicn.blog/review/" },
+          { "@type": "ListItem", "position": 3, "name": "Kuromi (库洛米)", "item": "https://tizicn.blog/review/kuromi/" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Kuromi（库洛米）独立评测：协议演进、闲时倍率与适用人群",
+        "datePublished": "2026-12-03",
+        "dateModified": "2026-12-03",
+        "author": { "@type": "Organization", "name": "TiziCN Blog" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-root-prefix="../..">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html"><span class="logo-mark">T</span><span>TiziCN</span><span class="logo-sub">机场节点资讯</span></a>
+      <nav class="nav-desktop" aria-label="主导航"><a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html" class="is-active">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a></nav>
+      <div class="header-actions"><button type="button" class="btn-icon" id="open-search">搜索</button><button type="button" class="btn-icon menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-mobile">菜单</button></div>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile"><a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html" class="is-active">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a></nav>
+  </header>
+
+  <main id="main-content">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../../index.html">首页</a></li><li><a href="../index.html">机场评测</a></li><li aria-current="page">Kuromi (库洛米)</li></ol></nav>
+        <div class="page-head-inner">
+          <div class="card-meta"><span class="badge badge-official">官方公开资料整理</span><span class="badge badge-unverified">实时速率尚未实测</span></div>
+          <h1>Kuromi（库洛米）独立评测：协议演进、闲时倍率与适用人群</h1>
+          <div class="meta-bar"><span>发布日期：2026-12-03</span><span>最后核验：2026-12-03</span><span><a href="../../airport/kuromi/index.html">查看品牌资料档案 →</a></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container layout-article">
+      <article class="prose">
+        <div class="callout">
+          <div class="callout-title">一句话结论</div>
+          <p style="margin:0;">Kuromi 是较早全面转向 Shadowsocks-2022 与 AnyTLS 协议的专线机场，Base（200GB）与 Pro（500GB）档标称单 GB 成本具有竞争力；但入门 Air 档限制 2–3 个在线 IP 且要求使用支持新协议的现代客户端，老旧软件无法兼容。</p>
+        </div>
+
+        <h2>一、机场基本介绍</h2>
+        <p><strong>【官方公开资料】</strong>Kuromi（库洛米）在公开资料中定位为中高端 IEPL 专线服务商，特点在于跟进较新的抗探测加密协议（SS-2022、AnyTLS），并针对夜间特定时段推出了低流量倍率机制（例如公开资料提及的 0.1x 夜间闲时倍率，具体生效时段以官网面板公告为准）。</p>
+
+        <h2>二、套餐价格表</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>套餐名称</th><th>计费周期</th><th>公开区间参考价</th><th>月度流量</th><th>每 GB 估算 (1x)</th><th>已知限制</th></tr></thead>
+            <tbody>
+              <tr><td>Air / 迷你套餐</td><td>月付</td><td>约 ¥32–40 / 月</td><td>50 GB / 月</td><td>约 ¥0.64 / GB 起</td><td>限 2–3 在线 IP</td></tr>
+              <tr><td>Base / 个人基础</td><td>月付</td><td>约 ¥40–52 / 月</td><td>200 GB / 月</td><td>约 ¥0.20 / GB 起</td><td>高阶限制尚未核实</td></tr>
+              <tr><td>Pro / 高级套餐</td><td>月付</td><td>约 ¥66–75 / 月起</td><td>500 GB / 月</td><td>约 ¥0.13 / GB 起</td><td>高阶限制尚未核实</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>三、节点与线路资料</h2>
+        <p>公开资料标称为 IEPL 专线架构，覆盖常见亚洲与欧美节点，但完整实时节点清单、单节点峰值带宽及晚高峰丢包率<strong>尚未在本站实测或逐一核实</strong>。</p>
+
+        <h2>四、客户端支持（重要兼容性提示）</h2>
+        <p><strong>【编辑整理资料】</strong>由于采用了 Shadowsocks-2022 与 AnyTLS 等较新协议，已停止维护的老旧客户端（如旧版 Clash for Windows、旧版 Clash for Android）通常<strong>无法解析或连接节点</strong>。建议使用内置最新 Mihomo 或 sing-box 内核的工具：</p>
+        <ul>
+          <li>Windows：<a href="../../guides/windows/index.html">Clash Verge Rev</a> 或新版 v2rayN</li>
+          <li>Android：<a href="../../guides/android/index.html">FlClash</a> 或 ClashMetaForAndroid</li>
+          <li>iOS：<a href="../../guides/ios/index.html">Shadowrocket（需更新至较新版本）</a></li>
+          <li>macOS：<a href="../../guides/macos/index.html">Mihomo Party / FlClash</a></li>
+        </ul>
+
+        <h2>五、AI 与流媒体支持</h2>
+        <p>公开资料提及对 Netflix、Disney+ 及 ChatGPT 做了优化适配，但不同时段落地 IP 状态会有变化，实际解锁表现标记为<strong>尚未实测</strong>。</p>
+
+        <h2>六、优缺点分析</h2>
+        <p><strong>优点：</strong>① Base（约 ¥40–52/200GB）与 Pro（约 ¥66–75/500GB）单位流量成本在专线梯队中较低；② 协议较新，加密特性更符合当前客户端生态；③ 夜间低倍率设计适合夜间下载或看视频用户。</p>
+        <p><strong>缺点：</strong>① Air 入门档仅 50GB 且限制 2–3 在线 IP，性价比远不如 Base；② 对老旧客户端不兼容，新手需先更新软件；③ 本站未完成实时测速。</p>
+
+        <h2>七、适合人群与购前注意</h2>
+        <p>适合愿意安装新版 Mihomo / FlClash 客户端、日常月流量在 200GB 以上的用户。购买前务必确认自己的主力设备（特别是旧版路由器插件）是否支持 SS-2022 与 AnyTLS，同时不要将家庭共享设备全部挂在入门 Air 账号下以免触发 IP 数量限制。</p>
+
+        <h2>八、FAQ</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>为什么导入 Kuromi 订阅后显示没有节点或报错？</summary><div class="faq-answer">大概率是客户端内核版本过老，不支持 SS-2022 或 AnyTLS。请更换为 Clash Verge Rev、FlClash、Mihomo Party 或新版 Shadowrocket 后重新拉取订阅。</div></details>
+          <details class="faq-item"><summary>Air 档和 Base 档差价很小，怎么选？</summary><div class="faq-answer">Air 约 ¥32 起给 50GB，Base 约 ¥40 起给 200GB，差价约 ¥8 却多了 4 倍流量，只要每月不是只用几 GB 的纯文字查询，Base 合理得多。</div></details>
+        </div>
+
+        <h2>九、相关比较与来源</h2>
+        <p>对比同价位 <a href="../flowercloud/index.html">花云评测</a>，或进入 <a href="../../compare/index.html">机场横向对比工具</a>。<strong>数据来源：</strong>2025–2026 公开社区整理；<strong>最后核验日期：</strong>2026-12-03。</p>
+      </article>
+      <aside class="sidebar">
+        <div class="sidebar-box"><h3>快速核验状态</h3><ul class="sidebar-list"><li>套餐价格：公开区间整理</li><li>协议支持：SS-2022 / AnyTLS</li><li>设备上限：Air 限 2–3 在线 IP</li><li>实测速率：暂无实测</li></ul></div>
+        <div class="sidebar-box"><h3>其他评测</h3><ul class="sidebar-list"><li><a href="../flowercloud/index.html">花云评测</a></li><li><a href="../tag/index.html">TAG 评测</a></li><li><a href="../wgetcloud/index.html">WgetCloud 评测</a></li><li><a href="../nexitally/index.html">Nexitally 评测</a></li></ul></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3 class="footer-title">TiziCN Blog (tizicn.blog)</h3><p style="font-size:0.875rem;color:#94a3b8;">客观中文机场资料库与教程站。</p></div>
+        <div><h3 class="footer-title">网站导航</h3><ul class="footer-links"><li><a href="../../index.html">首页</a></li><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">综合排行</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3 class="footer-title">教程与百科</h3><ul class="footer-links"><li><a href="../../guides/index.html">使用教程</a></li><li><a href="../../blog/index.html">选型指南</a></li><li><a href="../../glossary/index.html">知识百科</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+        <div><h3 class="footer-title">站点政策</h3><ul class="footer-links"><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../contact/index.html">联系方式</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 TiziCN Blog (https://tizicn.blog)</span><span>最后核验：2026-12-03</span></div>
+    </div>
+  </footer>
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true"><div class="modal-dialog"><div class="modal-head"><input type="search" id="search-input" class="search-input" placeholder="搜索关键词..."><button type="button" class="btn btn-secondary btn-sm" id="close-search">关闭</button></div><div class="search-results" id="search-results"></div></div></div>
+  <script src="../../js/search-data.js"></script><script src="../../js/search.js"></script><script src="../../js/main.js"></script>
+</body>
+</html>
