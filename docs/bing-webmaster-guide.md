@@ -14,7 +14,7 @@
 
 1. 在左侧菜单打开 **Sitemaps -> Submit sitemap**。
 2. 提交索引地址：`https://tizicn.blog/sitemap-index.xml`。
-3. 确认状态显示为 **Success**，且发现的 URL 数量与 `sitemap.xml`（66 个正式页面，不含 `404.html`）一致。
+3. 确认状态显示为 **Success**，且发现的 URL 数量与 `sitemap.xml`（186 个正式页面，不含 `404.html`）一致。
 
 ## 三、IndexNow 配置与验证
 

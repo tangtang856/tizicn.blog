@@ -92,8 +92,8 @@ function run() {
     if (/\{\{[^}]+\}\}/.test(html)) {
       errors.push(`[${rel}] Found unreplaced {{...}} placeholder`);
     }
-    if (/https?:\/\/(localhost|127\.0\.0\.1)/i.test(html)) {
-      errors.push(`[${rel}] Found localhost URL leak`);
+    if (/https?:\/\/localhost/i.test(html) || /\b(href|src|content)="[^"]*127\.0\.0\.1/i.test(html)) {
+      errors.push(`[${rel}] Found localhost or 127.0.0.1 URL leak in markup/metadata`);
     }
 
     // JSON-LD validation

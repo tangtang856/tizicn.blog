@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash / Mihomo 代理环境排查与修复 DNS 泄露（Fake-IP）教程 | TiziCN Blog</title>
+  <meta name="description" content="逐步教你用工具检查本地是否发生 DNS 泄露，并对比 Fake-IP 与 Redir-Host 模式下配置分流 DNS 的核心原则。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tizicn.blog/guides/router-dns-leak-fix/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Clash / Mihomo 代理环境排查与修复 DNS 泄露（Fake-IP）教程 | TiziCN Blog">
+  <meta property="og:description" content="逐步教你用工具检查本地是否发生 DNS 泄露，并对比 Fake-IP 与 Redir-Host 模式下配置分流 DNS 的核心原则。">
+  <meta property="og:url" content="https://tizicn.blog/guides/router-dns-leak-fix/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizicn.blog/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://tizicn.blog/guides/"},{"@type":"ListItem","position":3,"name":"代理环境排查 DNS 泄露配置教程","item":"https://tizicn.blog/guides/router-dns-leak-fix/"}]},{"@type":"Article","headline":"路由器与桌面端代理环境排查 DNS 泄露（Fake-IP vs Redir-Host）教程","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Organization","name":"TiziCN Blog"}}]}</script>
+</head>
+<body data-root-prefix="../..">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html"><span class="logo-mark">T</span><span>TiziCN</span><span class="logo-sub">机场节点资讯</span></a>
+      <nav class="nav-desktop" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+        <a href="../../recommend/index.html">机场推荐</a>
+        <a href="../../ranking/overall/index.html">机场排行</a>
+        <a href="../../review/index.html">机场评测</a>
+        <a href="../../compare/index.html">机场对比</a>
+        <a href="../../guides/index.html" class="is-active">使用教程</a>
+        <a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="open-search">搜索</button>
+        <button type="button" class="btn-icon menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-mobile">菜单</button>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile">
+      <a href="../../index.html">首页</a><a href="../../recommend/index.html">机场推荐</a><a href="../../ranking/overall/index.html">机场排行</a><a href="../../review/index.html">机场评测</a><a href="../../compare/index.html">机场对比</a><a href="../../guides/index.html">使用教程</a><a href="../../blog/index.html">博客文章</a>
+    </nav>
+  </header>
+  <main id="main-content">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../../index.html">首页</a></li><li><a href="../index.html">使用教程</a></li><li aria-current="page">代理环境排查 DNS 泄露配置教程</li></ol></nav>
+        <div class="page-head-inner">
+          <div class="card-meta"><span class="badge badge-editorial">DNS 与排障</span></div>
+          <h1>路由器与桌面端代理环境排查 DNS 泄露（Fake-IP vs Redir-Host）教程</h1>
+          <p>节点明明选的是美国或日本，但某些网站仍然识别出国内地区或直接打不开，往往是因为域名解析（DNS）没有跟着代理一起走，而是泄露给了本地宽带运营商 DNS。</p>
+          <div class="meta-bar"><span>发布日期：2026-12-03</span><span>最后核验：2026-12-03</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="container layout-article">
+      <article class="prose">
+        <h2>一、为什么会发生 DNS 泄露？</h2>
+        <p>当系统优先向路由器获取的本地运营商 DNS 发送查询请求时，不仅海外域名解析结果可能被污染，部分海外风控平台还会根据 DNS 出口 IP 判断真实所在地。</p>
+        
+        <h2>二、在客户端开启 Fake-IP 与接管 DNS</h2>
+        <p>现代 Mihomo 客户端默认配置了 Fake-IP 模式：所有经代理匹配的海外域名不会在本地提前解析成真实 IP，而是由客户端先返回一个保留段假 IP，把域名直接交给远端节点服务器去解析，从机制上消除海外域名 DNS 泄露。</p>
+        
+        <h2>三、手动检查与浏览器 DoH 冲突提醒</h2>
+        <p>注意 Chrome/Edge 浏览器自带的“使用安全 DNS（DoH）”功能有时会绕过客户端 DNS 接管，若遇到分流异常，可尝试在浏览器设置中关闭自带 DoH，交由代理客户端统一分流。</p>
+        
+        <h2>相关推荐与下一步</h2>
+        <p>配置好客户端后，可前往 <a href="../../ranking/overall/index.html">14 家机场综合排行榜</a> 或 <a href="../../compare/index.html">横向对比工具</a> 挑选匹配您协议与预算的订阅方案。</p>
+      </article>
+      <aside class="sidebar">
+        <div class="sidebar-box">
+          <h3>相关教程与知识</h3>
+          <ul class="sidebar-list">
+            <li><a href="../../blog/fake-ip-vs-redir-host/index.html">Fake-IP 与 Redir-Host 深度解析</a></li><li><a href="../../blog/dns-leak-principle/index.html">DNS 泄露原理解析</a></li>
+            <li><a href="../index.html">返回 30 篇教程总目录</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h3 class="footer-title">TiziCN Blog (tizicn.blog)</h3><p style="font-size:0.875rem;color:#94a3b8;">客观中文机场资料库与教程站。</p></div>
+        <div><h3 class="footer-title">网站导航</h3><ul class="footer-links"><li><a href="../../index.html">首页</a></li><li><a href="../../recommend/index.html">机场推荐</a></li><li><a href="../../ranking/overall/index.html">排行榜</a></li><li><a href="../../compare/index.html">机场对比</a></li></ul></div>
+        <div><h3 class="footer-title">内容栏目</h3><ul class="footer-links"><li><a href="../../review/index.html">独立评测</a></li><li><a href="../../guides/index.html">使用教程</a></li><li><a href="../../blog/index.html">选型指南</a></li><li><a href="../../glossary/index.html">知识百科</a></li><li><a href="../../sitemap-index.xml">Sitemap</a></li></ul></div>
+        <div><h3 class="footer-title">站点政策</h3><ul class="footer-links"><li><a href="../../editorial-policy/index.html">编辑政策</a></li><li><a href="../../about/index.html">关于我们</a></li><li><a href="../../contact/index.html">联系方式</a></li><li><a href="../../privacy-policy/index.html">隐私政策</a></li><li><a href="../../disclaimer/index.html">免责声明</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 TiziCN Blog (https://tizicn.blog)</span><span>最后更新：2026-12-03</span></div>
+    </div>
+  </footer>
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true"><div class="modal-dialog"><div class="modal-head"><input type="search" id="search-input" class="search-input" placeholder="搜索关键词..."><button type="button" class="btn btn-secondary btn-sm" id="close-search">关闭</button></div><div class="search-results" id="search-results"></div></div></div>
+  <script src="../../js/search-data.js"></script><script src="../../js/search.js"></script><script src="../../js/main.js"></script>
+</body>
+</html>
