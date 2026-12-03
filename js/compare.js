@@ -7,7 +7,7 @@
 
   if (!chipsEl || !tableArea || !data.length) return;
 
-  var selectedIds = ["breezenet", "feimaoyun", "yinxingren"];
+  var selectedIds = ["breezenet", "muguang", "feimaoyun"];
 
   var rows = [
     { key: "testStatus", label: "资料来源性质" },
