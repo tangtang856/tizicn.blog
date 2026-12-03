@@ -54,12 +54,54 @@
         <div class="callout"><div class="callout-title">核心结论</div><p style="margin:0;">电信普通宽带直连海外 VPS 默认走拥挤的 163 骨干网，晚高峰极易高丢包；因此面向国内用户的机场普遍采用“国内多线 BGP 入口 + IEPL 内网专线”或优化路由来绕开公网拥塞。</p></div>
         <h2>一、163 与 CN2 差异简述</h2>
         <p>163 骨干网承载了绝大多数民用宽带国际流量，白天通常顺畅但晚高峰国际出口排队严重；CN2（特别是 CN2 GIA）则优先级更高、跳数更少，但服务器租赁成本也显著提高。</p>
-        <p>对于使用机场的用户而言，绝大多数优质中转和专线机场（如微风网络、暮光网络、隐形人、闪跃、灵猫等）已在国内侧接好了三网 BGP 入口，用户无需自己研究单个 VPS 是否含 CN2。</p>
+        <p>对于使用机场的用户而言，绝大多数优质中转和专线机场（如<a href="../../review/breezenet/index.html">微风网络</a>、暮光网络、隐形人、闪跃、灵猫等）已在国内侧接好了三网 BGP 入口，用户无需自己研究单个 VPS 是否含 CN2。</p>
         
         <h2>延伸对比与工具</h2>
         <p>可直接使用 <a href="../../compare/index.html">机场横向对比工具</a> 并排核对 14 家合作品牌的价格、流量、设备数与协议支持，或返回 <a href="../index.html">100 篇精选文章目录</a>。</p>
+      
+        <!-- ENRICH_RELATED_START -->
+        <section class="related-box" aria-label="同专题延伸阅读（二、网络线路、骨干网与地区节点）">
+          <h3>同专题延伸阅读（二、网络线路、骨干网与地区节点）</h3>
+          <ul class="related-grid">
+            <li><a href="../mobile-broadband-qos/index.html">中国移动宽带与 5G 为什么更依赖中转与专线？</a></li>
+            <li><a href="../bgp-entry-explained/index.html">什么是国内多线 BGP 入口？</a></li>
+            <li><a href="../iplc-vs-iepl-difference/index.html">IPLC 与 IEPL 专线底层架构异同解析</a></li>
+            <li><a href="../../review/lingmao/index.html">品牌实测资料：#5 灵猫（¥25/月起 · IPLC）</a></li>
+          </ul>
+        </section>
+        <!-- ENRICH_RELATED_END -->
+        <!-- ENRICH_PAGER_START -->
+        <nav class="pager-nav" aria-label="连续阅读导航">
+          <a class="pager-card pager-prev" href="../iepl-vs-transit-nodes/index.html">
+            <span class="pager-dir">&larr; 上一篇文章</span>
+            <span class="pager-title">VPN 节点怎么看？IEPL 专线与中转线路区别解析</span>
+          </a>
+          <a class="pager-card pager-next" href="../unicom-broadband-nodes/index.html">
+            <span class="pager-dir">下一篇文章 &rarr;</span>
+            <span class="pager-title">中国联通宽带用户选择机场节点的特征与误区</span>
+          </a>
+          <div class="pager-hub-row">
+            <a href="../index.html">&larr; 返回 100 篇博客目录</a>
+            <span>快捷工具：<a href="../../ranking/overall/index.html">14 家综合排行</a> · <a href="../../ranking/value/index.html">性价比榜</a> · <a href="../../compare/index.html">横向参数对比</a></span>
+          </div>
+        </nav>
+        <!-- ENRICH_PAGER_END -->
       </article>
       <aside class="sidebar">
+        <!-- ENRICH_SIDEBAR_START -->
+        <div class="sidebar-box">
+          <h3>下一篇文章</h3>
+          <p style="font-size:0.86rem;margin-bottom:0.65rem;"><a href="../unicom-broadband-nodes/index.html"><strong>中国联通宽带用户选择机场节点的特征与误区 &rarr;</strong></a></p>
+          <ul class="sidebar-list" style="border-top:1px solid var(--border);padding-top:0.55rem;">
+            <li><a href="../index.html">返回 100 篇博客目录</a></li>
+            <li><a href="../../ranking/overall/index.html">2027 14 家综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">每 GB 性价比单价榜</a></li>
+            <li><a href="../../compare/index.html">机场横向对比工具</a></li>
+            <li><a href="../../guides/index.html">全平台客户端教程 (30 篇)</a></li>
+          </ul>
+        </div>
+        <!-- ENRICH_SIDEBAR_END -->
+      
         <div class="sidebar-box">
           <h3>相关阅读</h3>
           <ul class="sidebar-list">

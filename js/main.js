@@ -45,4 +45,21 @@
       openModal();
     }
   });
+
+  // Floating Back-to-Top button for easy navigation on long guides & directories
+  var topBtn = document.createElement("button");
+  topBtn.type = "button";
+  topBtn.className = "back-to-top";
+  topBtn.setAttribute("aria-label", "返回页面顶部");
+  topBtn.textContent = "↑ 顶部";
+  document.body.appendChild(topBtn);
+
+  function toggleTopBtn() {
+    if (window.scrollY > 360) topBtn.classList.add("is-visible");
+    else topBtn.classList.remove("is-visible");
+  }
+  window.addEventListener("scroll", toggleTopBtn, { passive: true });
+  topBtn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 })();
