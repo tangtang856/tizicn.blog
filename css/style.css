@@ -197,25 +197,39 @@ code {
   text-decoration: none;
 }
 
-.header-actions { display: flex; align-items: center; gap: 0.5rem; }
+.header-actions { display: flex; align-items: center; gap: 0.45rem; }
 
 .btn-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.35rem;
-  min-height: 38px;
-  padding: 0.4rem 0.75rem;
+  min-height: 36px;
+  padding: 0.38rem 0.72rem;
   border: 1px solid var(--border-strong);
   background: var(--bg-page);
   color: var(--text-primary);
   border-radius: var(--radius-sm);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
   font-family: inherit;
 }
 .btn-icon:hover { border-color: var(--accent); color: var(--accent); }
+.btn-contact-nav {
+  background: var(--bg-tint);
+  color: var(--accent);
+  border-color: #99f6e4;
+}
+.btn-contact-nav:hover {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+@media (max-width: 479px) {
+  .logo-sub { display: none; }
+}
 
 .menu-toggle { display: inline-flex; }
 
@@ -834,6 +848,80 @@ tbody tr:hover { background: var(--bg-tint); }
 .search-item:hover { background: var(--bg-tint); text-decoration: none; }
 .search-item-title { font-weight: 600; margin-bottom: 0.2rem; }
 .search-item-desc { font-size: 0.82rem; color: var(--text-muted); }
+
+/* Contact Modal */
+.contact-dialog {
+  max-width: 580px;
+  margin: 0 auto;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--accent);
+  box-shadow: 0 22px 54px rgba(17, 24, 39, 0.28);
+  overflow: hidden;
+}
+.contact-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-page);
+}
+.contact-modal-head h2 { margin: 0 0 0.25rem; font-size: 1.15rem; }
+.contact-modal-head p { margin: 0; font-size: 0.84rem; color: var(--text-muted); }
+.contact-modal-body { padding: 1.15rem 1.25rem 1.25rem; display: grid; gap: 0.85rem; }
+.contact-channel-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1rem;
+}
+.contact-channel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+.contact-channel-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--text-primary);
+}
+.contact-channel-val {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+  word-break: break-all;
+}
+.contact-channel-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.7rem;
+}
+.contact-channel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+.contact-modal-foot {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
 
 /* In-Page Quick TOC & Brand KPI Strip */
 .toc-strip {
