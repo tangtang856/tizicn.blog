@@ -7,13 +7,14 @@
 
   if (!chipsEl || !tableArea || !data.length) return;
 
-  var selectedIds = ["flowercloud", "kuromi", "tag"];
+  var selectedIds = ["breezenet", "feimaoyun", "yinxingren"];
 
   var rows = [
     { key: "testStatus", label: "资料来源性质" },
     { key: "startingPrice", label: "参考起步价格" },
     { key: "trafficSummary", label: "套餐流量范围" },
     { key: "costPerGbEstimate", label: "每 GB 成本估算" },
+    { key: "couponCode", label: "参考优惠码" },
     { key: "regions", label: "节点地区资料" },
     { key: "protocols", label: "支持协议" },
     { key: "deviceLimit", label: "在线设备限制" },
@@ -86,12 +87,13 @@
       html += "</tr>";
     });
 
-    html += "<tr><th>详情入口</th>";
+    html += "<tr><th>详情与直达</th>";
     selected.forEach(function (item) {
       html +=
         "<td>" +
         '<a href="../' + item.reviewPath + '">独立评测</a> · ' +
-        '<a href="../' + item.profilePath + '">资料档案</a>' +
+        '<a href="../' + item.profilePath + '">资料档案</a> · ' +
+        '<a href="' + item.affiliateUrl + '" target="_blank" rel="nofollow sponsored noopener noreferrer">官网注册</a>' +
         "</td>";
     });
     html += "</tr></tbody></table></div>";

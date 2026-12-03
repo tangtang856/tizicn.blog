@@ -29,8 +29,8 @@ function run() {
   const errors: string[] = [];
 
   // 1. Validate centralized airport database
-  if (!Array.isArray(AIRPORTS) || AIRPORTS.length < 5) {
-    errors.push("Expected at least 5 airports in src/data/airports.ts");
+  if (!Array.isArray(AIRPORTS) || AIRPORTS.length !== 14) {
+    errors.push(`Expected 14 airports in src/data/airports.ts, got ${AIRPORTS.length}`);
   }
 
   const airportsJs = fs.readFileSync(path.join(distDir, "js", "airports-data.js"), "utf8");

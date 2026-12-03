@@ -25,7 +25,7 @@
       resultsEl.innerHTML =
         '<div style="padding:1rem;color:#64748b;font-size:0.9rem;">未找到与“' +
         q.replace(/</g, "&lt;") +
-        '”相关的页面，请尝试搜索：机场推荐、性价比、花云、Clash、IEPL。</div>';
+        '”相关的页面，请尝试搜索：机场推荐、性价比、微风网络、飞猫云、Clash、IEPL。</div>';
       return;
     }
 

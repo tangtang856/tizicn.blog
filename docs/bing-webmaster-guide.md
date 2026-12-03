@@ -14,13 +14,13 @@
 
 1. 在左侧菜单打开 **Sitemaps -> Submit sitemap**。
 2. 提交索引地址：`https://tizicn.blog/sitemap-index.xml`。
-3. 确认状态显示为 **Success**，且发现的 URL 数量与 `sitemap.xml`（48 个正式页面，不含 `404.html`）一致。
+3. 确认状态显示为 **Success**，且发现的 URL 数量与 `sitemap.xml`（66 个正式页面，不含 `404.html`）一致。
 
 ## 三、IndexNow 配置与验证
 
 1. 部署后，先在浏览器访问 `https://tizicn.blog/9f4c8a2e7b1d4056a3c9e8d2b6f1047a.txt`，确认返回纯文本 `9f4c8a2e7b1d4056a3c9e8d2b6f1047a`（HTTP 200）。
 2. 当有**新增或实质更新**页面时再运行提交命令：
-   - 单页提交：`npm run indexnow -- --url https://tizicn.blog/review/flowercloud/`
+   - 单页提交：`npm run indexnow -- --url https://tizicn.blog/review/breezenet/`
    - 变更页提交：`npm run indexnow -- --changed`
 3. **重要提示**：IndexNow 返回 HTTP 200/202 仅代表服务端已收到通知，**不代表 Bing 已完成抓取或收录**。禁止每次构建无差别推送全站 URL。
 

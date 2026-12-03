@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>编辑政策与核验标准 | TiziCN Blog</title>
-  <meta name="description" content="TiziCN Blog 编辑政策：明确内容来源分类、推荐与排行榜排序依据、数据定期核验机制以及商业合作与联盟推广披露原则。">
+  <meta name="description" content="TiziCN Blog 编辑政策：明确内容来源分类、14家合作品牌推荐标准、排行榜数学计算依据及联盟推广披露原则。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://tizicn.blog/editorial-policy/">
   <meta property="og:type" content="website">
@@ -21,22 +21,20 @@
   <a class="skip-link" href="#main-content">跳到主要内容</a>
   <header class="site-header"><div class="container header-inner"><a class="site-logo" href="../index.html"><span class="logo-mark">T</span><span>TiziCN</span><span class="logo-sub">机场节点资讯</span></a><nav class="nav-desktop" aria-label="主导航"><a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/overall/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html">使用教程</a><a href="../blog/index.html">博客文章</a></nav><div class="header-actions"><button type="button" class="btn-icon" id="open-search">搜索</button><button type="button" class="btn-icon menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-mobile">菜单</button></div></div><nav class="nav-mobile" id="nav-mobile"><a href="../index.html">首页</a><a href="../recommend/index.html">机场推荐</a><a href="../ranking/overall/index.html">机场排行</a><a href="../review/index.html">机场评测</a><a href="../compare/index.html">机场对比</a><a href="../guides/index.html">使用教程</a><a href="../blog/index.html">博客文章</a></nav></header>
   <main id="main-content">
-    <div class="page-head"><div class="container"><nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li aria-current="page">编辑政策</li></ol></nav><div class="page-head-inner"><h1>编辑政策与数据核验标准</h1></div></div></div>
+    <div class="page-head"><div class="container"><nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li aria-current="page">编辑政策</li></ol></nav><div class="page-head-inner"><h1>编辑政策与联盟推广披露</h1></div></div></div>
     <div class="container layout-article">
       <article class="prose">
         <h2>一、内容来源的四级分类</h2>
         <ul>
-          <li><strong>官方公开资料（official-data）</strong>：整理自服务商公开套餐阶梯、开源客户端官方文档或公开协议标准。</li>
-          <li><strong>编辑整理资料（editorial）</strong>：基于多方公开技术文档归纳的使用步骤、计算公式与术语解释。</li>
-          <li><strong>实际测试结果（tested）</strong>：仅当完成实际网络环境采样后才会启用该标记；当前所有收录机场均未启用该标记，故全站不展示虚构测速或延迟成绩。</li>
-          <li><strong>尚未核实资料（unverified）</strong>：对于未一致披露的设备并发上限、实时节点总数、动态域名等，一律明示“尚未核实”。</li>
+          <li><strong>公开参考资料（official-data）</strong>：本站收录的 14 家机场套餐售价、流量、协议与设备数均提取整理自指定公开评测参考源（<code>jiediantuijian.shop</code>）及服务商公开规则，统一在 <code>src/data/airports.ts</code> 维护。</li>
+          <li><strong>编辑整理资料（editorial）</strong>：客户端教程、每 GB 单价计算方法与术语解释。</li>
+          <li><strong>实际测试结果（tested）</strong>：仅当本站完成独立本地多地实测采样时方可使用该标记；当前站点未进行独立测速，因此全站不复制他人测速跑分表，所有品牌均诚实标注“未独立实测”。</li>
+          <li><strong>尚未核实资料（unverified）</strong>：若某项参数缺漏或随动态变化，则明确标注“尚未核实”。</li>
         </ul>
-        <h2>二、推荐标准与排行榜依据</h2>
-        <p>所有推荐卡片、排行榜与对比工具均从统一数据库 <code>src/data/airports.ts</code> 读取。性价比排行严格使用每 GB 成本公式并区分月付/季付/年付，未核实套餐不参与自动排序。</p>
-        <h2>三、更新机制</h2>
-        <p>每篇评测与资料页均标注“最后核验日期”。当发现套餐涨价、协议变更或客户端项目迁移时，我们会同步更新数据库与页面日期并触发 Sitemap 更新。</p>
-        <h2>四、商业合作与联盟推广披露</h2>
-        <p>当前版本页面未植入任何商业推广链接。若未来任何页面接入合法披露的推广返佣链接，均会在页面显著位置标明“包含推广链接”，且商业合作不会影响客观参数记录、限制条款披露或性价比数学排序结果。</p>
+        <h2>二、排行榜依据</h2>
+        <p>性价比榜严格按照 <code>每 GB 单价 = 套餐价格 ÷ (可用流量 ÷ 倍率)</code> 自动排序，且明确分离月付、年付折算与不限时流量包，绝不混排误导。</p>
+        <h2>三、商业合作关系与联盟推广披露（Affiliate Disclosure）</h2>
+        <p>本站前往 14 家机场官网的直达注册按钮包含联盟推广参数（统一标记 <code>rel="nofollow sponsored noopener noreferrer"</code>）。若您通过这些链接注册并购买套餐，本站可能获得一定比例的推广返佣，用于覆盖域名与服务器运维成本。这不会增加您的任何购买金额，也不会改变每 GB 单价等数学排序或隐瞒任何缺点限制。</p>
       </article>
       <aside class="sidebar"><div class="sidebar-box"><h3>信任与规范</h3><ul class="sidebar-list"><li><a href="../about/index.html">关于我们</a></li><li><a href="../privacy-policy/index.html">隐私政策</a></li><li><a href="../disclaimer/index.html">免责声明</a></li><li><a href="../contact/index.html">联系方式</a></li></ul></div></aside>
     </div>
