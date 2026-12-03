@@ -143,7 +143,7 @@ window.AIRPORTS_DATA = [
     id: "kuajiecloud",
     name: "跨界",
     slug: "kuajiecloud",
-    affiliateUrl: "https://vip02.kuajieaff.com/#/?code=CpJKZicY",
+    affiliateUrl: "https://vip02.kuajieaff.com/#/?code=gUdHVaoC",
     couponCode: "无",
     reviewPath: "review/kuajiecloud/index.html",
     profilePath: "airport/kuajiecloud/index.html",
