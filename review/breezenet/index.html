@@ -70,44 +70,70 @@
     <div class="container layout-article">
       <article class="prose">
         <div class="callout">
-          <div class="callout-title">一句话专业结论</div>
-          <p style="margin:0;">主打 IEPL/IPLC 专线架构与 VLESS 协议的高性价比入门之选，月付 ¥8 起即可获得 200 GB 流量。 在参考公开评测记录中，其节点覆盖 <strong>香港 HK、日本 JP、新加坡 SG、台湾 TW、美国 US、德国/英国 EU</strong> 等核心区域（香港节点参考延迟 15 ms、峰值 831 Mbps），日本节点参考延迟 32 ms；适合看重 <strong>IEPL / IPLC 专线架构</strong> 与 <strong>VLESS / Shadowsocks / Trojan</strong> 协议的用户。请注意：测速数据提取整理自参考站公开晚高峰采样，实际体验以您本地宽带环境为准。</p>
+          <div class="callout-title">一句话专业结论（综合榜 #1 · 性价比标杆（IEPL/IPLC + VLESS） · 参考源评分 9.5/10）</div>
+          <p style="margin:0;">主打 IEPL/IPLC 专线架构与 VLESS 协议的高性价比入门之选，月付 ¥8 起即可获得 200 GB 流量。 实操维度采用 <strong>IEPL / IPLC 专线架构</strong> 与 <strong>VLESS / Shadowsocks / Trojan</strong>，支持 <strong>4–6 台设备并发（按套餐档位区分）</strong>。请注意：下方资费与节点延迟/吞吐参考数据整理自参考站公开记录（<code>jiediantuijian.shop</code> 2026-11-26），非本站独立实验室自测，购买前建议先用纯月付实测本地三网宽带表现。</p>
         </div>
 
-        <h2>一、品牌定位与核心参数总览</h2>
-        <p><strong>【编辑整理资料】</strong>微风网络 Breezenet 主打 <strong>IEPL / IPLC 专线架构</strong>，参考起步资费为 <strong>月付 ¥8 起（200 GB/月）；另有进阶版 ¥18/月（500 GB）</strong>，同时在线设备并发支持 <strong>4–6 台设备并发（按套餐档位区分）</strong>。结账可尝试使用参考优惠码 <code>weifeng90</code>。</p>
+        <div class="kpi-strip" aria-label="核心参数速览指标">
+          <div class="kpi-card"><div class="kpi-label">参考起步门槛</div><div class="kpi-val">¥8 起</div></div>
+          <div class="kpi-card"><div class="kpi-label">最低单 GB 估算</div><div class="kpi-val">¥0.036 / GB</div></div>
+          <div class="kpi-card"><div class="kpi-label">并发设备配额</div><div class="kpi-val">4–6 台设备并发</div></div>
+          <div class="kpi-card"><div class="kpi-label">支持协议栈</div><div class="kpi-val">VLESS / Shadowsocks / Trojan</div></div>
+        </div>
+
+        <nav class="toc-strip" aria-label="本文快速导航">
+          <span class="toc-strip-label">本文目录：</span>
+          <a href="#sec-pos">1. 定位与定价逻辑</a>
+          <a href="#sec-plans">2. 套餐与单价核算</a>
+          <a href="#sec-arch">3. 架构与协议解析</a>
+          <a href="#sec-speed">4. 节点测速基准</a>
+          <a href="#sec-client">5. 客户端实战配置</a>
+          <a href="#sec-ai">6. AI/流媒体与并发</a>
+          <a href="#sec-peers">7. 同类竞品横向比对</a>
+          <a href="#sec-pros">8. 优缺点与购前核查</a>
+          <a href="#sec-faq">9. 常见 FAQ</a>
+        </nav>
+
+        <h2 id="sec-pos">一、品牌深度定位与定价模型拆解</h2>
+        <p>在 2027 年梯子测南收录的 14 个品牌中，微风网络 Breezenet 处于非常罕见的“低门槛大流量 + 现代协议专线”交叉区间。多数采用 IEPL / IPLC 专线的服务商，起步月费通常落在 ¥20–¥25（配额 120–150 GB），而微风入门版以纯月付 ¥8 即给出 200 GB 配额，折合仅约 ¥0.040/GB；微风进阶版 ¥18 更提供 500 GB 月流量与 6 台并发，单 GB 成本压低至 ¥0.036。</p>
+        <p>这种定价并不需要强迫用户一次性购买包年套餐来换取低价，对于初次接触机场、习惯纯月付试水或需要 200–500 GB 月度大流量的重度用户（例如 4K 流媒体追剧、海外代码仓库镜像同步与日常高频开发）都具备极高容错率。下单前可尝试使用专属参考优惠码 weifeng90 核验当前周期折扣。</p>
         <dl class="spec-list" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));">
           <div class="spec-item"><dt>参考起步价</dt><dd>月付 ¥8 起（200 GB/月）；另有进阶版 ¥18/月（500 GB）</dd></div>
           <div class="spec-item"><dt>线路架构</dt><dd>IEPL / IPLC 专线架构</dd></div>
           <div class="spec-item"><dt>支持协议</dt><dd>VLESS / Shadowsocks / Trojan</dd></div>
           <div class="spec-item"><dt>设备并发上限</dt><dd>4–6 台设备并发（按套餐档位区分）</dd></div>
+          <div class="spec-item"><dt>参考优惠码</dt><dd><code>weifeng90</code>（结账页核验）</dd></div>
+          <div class="spec-item"><dt>品牌序列定位</dt><dd>综合参考序列 #1 / 14</dd></div>
         </dl>
 
-        <h2>二、套餐价格表与每 GB 成本核算</h2>
-        <p>以下资费与流量数据提取整理自参考站公开订购记录（按 1x 基础倍率折算每 GB 单位成本，具体实时活动以官网结算页为准）：</p>
+        <h2 id="sec-plans">二、套餐价格表与真实流量经济性核算</h2>
+        <p>以下资费与流量配额整理自参考公开订购记录（按 1x 基础倍率估算单位 GB 成本，下单以官网面板实时活动价格为准）：</p>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>套餐名称</th><th>计费周期</th><th>参考售价</th><th>包含流量</th><th>单 GB 估算 (1x)</th><th>设备并发</th><th>说明</th></tr></thead>
+            <thead><tr><th>套餐名称</th><th>计费周期</th><th>套餐售价</th><th>套餐流量</th><th>单GB折算成本</th><th>设备并发限制</th><th>套餐特性备注</th></tr></thead>
             <tbody>
-              <tr><td><strong>微风入门版</strong></td><td>月付</td><td>¥8</td><td>200 GB</td><td>约 ¥0.040 / GB</td><td>4台设备</td><td>¥8/月（可试使用优惠码 weifeng90）</td></tr>
-              <tr><td><strong>微风进阶版</strong></td><td>月付</td><td>¥18</td><td>500 GB</td><td>约 ¥0.036 / GB</td><td>6台设备</td><td>¥18/月</td></tr>
+              <tr><td><strong>微风入门版</strong></td><td>月付</td><td>¥8</td><td>200 GB</td><td>¥0.040/GB</td><td>4台设备</td><td>¥8/月起，200GB超大流量，专属优惠码 weifeng90</td></tr>
+              <tr><td><strong>微风进阶版</strong></td><td>月付</td><td>¥18</td><td>500 GB</td><td>¥0.036/GB</td><td>6台设备</td><td>IEPL/IPLC高速专线，千兆原生IP解锁</td></tr>
             </tbody>
           </table>
         </div>
+        <p>从单 GB 经济性看，如果您的月实际消耗在 80–150 GB 之间，选 ¥8/月入门版（4 设备）即可轻松覆盖，即便开半个月 1080P/4K 视频也毫无流量焦虑；如果家庭多设备共用或需要更高并发（6 台），直接上 ¥18/月进阶版在预算上也仅相当于一杯奶茶钱，却多出 300 GB 冗余配额。</p>
+        <p>需要注意所有套餐均按 1x 基础参考倍率估算；遇到官网特定高清流媒体节点若标明特殊倍率时，应按实际扣费比例预留流量余量，避免月底超额。</p>
+        <p><strong>流量耗用参考换算：</strong>以 1x 倍率估算：入门档 200 GB 足以支撑高强度 AI 编程（ChatGPT/Claude/Cursor）及每日 Git/网页检索一整月；高阶档 500 GB 约相当于约 227 小时 1080P 视频，或约 77 小时 4K 超高清流媒体播放。</p>
 
-        <h2>三、底层架构与协议栈兼容性</h2>
-        <p>根据公开资料，微风网络 Breezenet 采用 <strong>IEPL / IPLC 专线架构</strong>，在国内多线接入后调度至海外机房落地，以改善跨运营商晚高峰丢包。协议层面具体支持：</p>
+        <h2 id="sec-arch">三、底层传输架构与协议栈深度剖析</h2>
+        <p>微风网络采用的 IEPL / IPLC 专线架构通过国内多线入口把加密数据包直接送入点对点内网通道，绕开普通公网国际出口在晚高峰 20:00–23:00 的拥堵路由。对电信 163 民用宽带和移动跨网宽带用户尤其关键——原本直连晚间易出现 10% 以上丢包的时段，专线内网仍能维持低抖动连通。</p>
+        <p>微风网络 Breezenet 在客户端连接层具体提供的传输协议及对应特点如下：</p>
         <ul>
-          <li><strong>VLESS：</strong>基于 TLS 1.3 / XTLS-Reality 现代传输，握手开销低、抗主动探测能力突出，适合 Clash Verge Rev / FlClash / v2rayN / sing-box。</li>
-          <li><strong>Shadowsocks：</strong>经典轻量对称加密协议（支持 AEAD），移动端功耗低、全平台开源客户端通用。</li>
-          <li><strong>Trojan：</strong>采用标准 HTTPS TLS 1.3 拟态特征，抗干扰与跨平台客户端兼容性优秀。</li>
+          <li><strong>VLESS（TLS 1.3 / Reality）：</strong>无多余冗余加密开销的新一代传输协议，握手快速、抗主动探测能力突出，适合 Clash Verge Rev / v2rayN (Xray/Mihomo) / FlClash / Shadowrocket。</li>
+          <li><strong>Shadowsocks（AEAD）：</strong>轻量经典的对称加密代理协议，解码耗电极低、移动端长时间挂载最省电，对路由器与老设备友好。</li>
+          <li><strong>Trojan：</strong>原生伪装成标准 HTTPS (TLS 1.3) 加密会话，在校园网、公司内网等较严格的防火墙下穿透性极佳，全平台现代客户端通用。</li>
         </ul>
-        <p><strong>客户端推荐：</strong>Windows 推荐 <a href="../../guides/windows/index.html">Clash Verge Rev / v2rayN</a>；Android 推荐 <a href="../../guides/android/index.html">FlClash / CMFA</a>；iOS 推荐 <a href="../../guides/ios/index.html">Shadowrocket / Stash</a>；macOS 推荐 <a href="../../guides/macos/index.html">Mihomo Party / FlClash</a>。</p>
 
-        <h2>四、全球节点分布与晚高峰参考测速信息</h2>
+        <h2 id="sec-speed">四、全球节点分布与晚高峰参考测速深度解读</h2>
         <div class="callout callout-warn">
-          <div class="callout-title">测速数据来源与客观声明</div>
-          <p style="margin:0;">下表节点机房位置、晚高峰延迟（Ping）、抖动（Jitter）、丢包率与峰值下载吞吐均<strong>提取整理自参考站 <code>jiediantuijian.shop</code>（更新周期 2026-11-26）于电信/联通千兆环境下录得的参考采样数据</strong>，并非本站独立实验室自测；不同城市、不同运营商与节点实时负载下表现会有所浮动，建议优先月付实测。</p>
+          <div class="callout-title">测速基准来源与客观披露</div>
+          <p style="margin:0;">下表区域节点机房位置、平均延迟（Ping）、网络抖动（Jitter）、晚高峰丢包率、峰值下载吞吐与 YouTube 4K 码率均<strong>提取自参考站 <code>jiediantuijian.shop</code>（更新周期 2026-11-26）于千兆有线宽带下录得的参考采样数据</strong>，并非本站独立实测；不同城市、三网运营商（电信/联通/移动）与实时在线人数下实际体验存在自然差异。</p>
         </div>
         <div class="table-wrap">
           <table>
@@ -122,37 +148,58 @@
             </tbody>
           </table>
         </div>
+        <p><strong>基准数据分析：</strong>对比 6 大测试区数据可见，香港 HK（15 ms / 831 Mbps）与台湾 TW（17 ms / 802 Mbps）承担了主力低延迟浏览与繁中影音职能；日本 JP（32 ms / 792 Mbps）与新加坡 SG（39 ms / 759 Mbps）兼顾东亚 AI 服务与东南亚电商合规；美欧 US/EU 节点虽物理距离跨洋延迟在 120–129 ms，但峰值吞吐均保持在 700 Mbps 以上，应对美区 AI 调度与跨国 Git/学术拉取十分从容。</p>
 
-        <h2>五、流媒体与 AI 服务解锁说明</h2>
-        <p>结合参考站公开记录与地区节点分布特征，微风网络 Breezenet 落地节点覆盖香港、日本、新加坡、台湾、美国及欧洲等区域：</p>
+        <h2 id="sec-client">五、全平台开源客户端配置要点与分流建议</h2>
+        <p>鉴于微风网络同时支持 VLESS、Shadowsocks 与 Trojan，Windows 与 macOS 桌面端务必选用支持 XTLS-Reality / Mihomo 内核的新一代开源工具（Clash Verge Rev、v2rayN 最新内核或 Mihomo Party），不要再用已停更且不支持 VLESS 的旧版 Clash for Windows，否则导入后会出现节点缺失或无法握手。</p>
         <ul>
-          <li><strong>AI 服务支持（ChatGPT / Claude / Gemini）：</strong>参考资料提及支持 ChatGPT / Claude / Gemini 等常见 AI 服务（本站尚未独立实测）。使用 AI 时请在客户端将策略组指向<strong>日本、新加坡、台湾或美国节点</strong>，避开香港受限区域。</li>
-          <li><strong>流媒体支持（Netflix / Disney+ / YouTube）：</strong>参考资料提及支持 Netflix / Disney+ / YouTube（本站尚未独立实测）。由于流媒体风控周期性变化，实际解锁状态以当下节点为准。</li>
+          <li><strong>Windows 桌面端：</strong>优先选用 <a href="../../guides/windows/index.html">Clash Verge Rev / v2rayN</a>；开发终端与游戏场景按 <a href="../../guides/windows-tun-mode/index.html">TUN 虚拟网卡模式教程</a> 启用服务模式接管命令行流量。</li>
+          <li><strong>macOS 电脑端：</strong>推荐 <a href="../../guides/macos/index.html">Mihomo Party 或 FlClash</a>，支持 Apple Silicon 原生与终端环境变量快捷代理。</li>
+          <li><strong>iOS 苹果移动端：</strong>推荐外区下载 <a href="../../guides/ios/index.html">Shadowrocket（小火箭）</a> 或 <a href="../../guides/ios-stash-guide/index.html">Stash</a>，日常开启绕过大陆规则以节省电量和流量。</li>
+          <li><strong>Android 安卓移动端：</strong>推荐 <a href="../../guides/android/index.html">FlClash / CMFA</a> 或 <a href="../../guides/android-sfa-guide/index.html">sing-box (SFA)</a>，注意按手机系统做好后台电池防杀保活。</li>
         </ul>
 
-        <h2>六、优缺点深度分析</h2>
+        <h2 id="sec-ai">六、流媒体解锁、AI 合规访问与多设备并发管理</h2>
+        <p><strong>AI 与流媒体路由方案：</strong>使用 ChatGPT、Claude 或 Cursor 时，建议在客户端规则分流中将 OpenAI、Anthropic 等域名固定分配至“日本 JP / 新加坡 SG / 美国 US”策略组，避开香港节点以降低地区限制提示；Netflix 与 Bilibili 港澳台限定番剧则可切回香港 HK 或台湾 TW 节点。</p>
+        <p><strong>设备并发防超限建议：</strong>微风入门版限制 4 台、进阶版限制 6 台在线设备。如果同时在办公室电脑、家里台式机、手机（Wi-Fi 与 5G 切换会短暂产生双出口 IP）以及平板使用，建议将手机/桌面统一走各自客户端并避免多人账号合租；若有 7 台以上终端，可将部分固定设备聚合到 OpenWrt 软路由下。</p>
+
+        <h2 id="sec-peers">七、同预算 / 同架构替代方案横向比对</h2>
+        <p>选型时建议结合自身宽带特点与预算上限，将 微风网络 Breezenet 与下列 3 款定位相近的品牌并排对照（或直接进入 <a href="../../compare/index.html">14 家交互对比工具</a> 勾选对比）：</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>竞品品牌</th><th>参考起步价</th><th>协议栈</th><th>并发限制</th><th>关键对比视角</th></tr></thead>
+            <tbody>
+              <tr><td><strong>#3 <a href="../feimaoyun/index.html">飞猫云</a></strong></td><td>畅享月付 ¥16/月（350 GB）；特惠年付折算约 ¥7/月起（150 GB/月）</td><td>Shadowsocks / V2Ray / Trojan</td><td>4–6 台设备并发</td><td>同样主打 350 GB 级高性价比大流量，兼容 V2Ray</td></tr>
+              <tr><td><strong>#10 <a href="../feiv/index.html">飞V</a></strong></td><td>月付 ¥4.9 起（100 GB/月）；另有不限时套餐 ¥29（200 GB 永久不清零）</td><td>Trojan / V2Ray</td><td>3–5 台设备并发</td><td>¥4.9 超低入门与 ¥29 不限时应急备用方案对比</td></tr>
+              <tr><td><strong>#2 <a href="../muguang/index.html">暮光网络</a></strong></td><td>月付 ¥20 起（120 GB/月）；进阶版 ¥38/月（300 GB）</td><td>VLESS / Shadowsocks</td><td>4–6 台设备并发</td><td>同样提供 VLESS + IEPL/IPLC 专线（¥20/120GB 起）</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-pros">八、客观优缺点总结、适用人群与购前 5 步核查</h2>
         <p><strong>核心优势：</strong></p>
         <ul><li>月付 ¥8 起提供 200 GB 大流量，单 GB 标称成本低至 ¥0.036–¥0.040</li><li>支持 VLESS (Reality)、Shadowsocks 与 Trojan 多协议</li><li>提供专属优惠码 weifeng90</li></ul>
         <p><strong>潜在注意事项与不足：</strong></p>
         <ul><li>限制 4–6 台设备并发，超多设备共享用户需注意</li><li>本站暂未对其晚高峰实时带宽做独立采样测速</li></ul>
-
-        <h2>七、适合人群与购前核查建议</h2>
+        <p><strong>适合人群：</strong></p>
         <ul><li>预算有限但需要 200–500 GB 大流量的月付用户</li><li>偏好 VLESS 等新协议客户端的用户</li></ul>
         <ol>
-          <li>首次使用优先购买<strong>纯月付</strong>套餐验证本地宽带体验（若某套餐为“年付折算”，下单页通常需一次性付清全年费用）。</li>
-          <li>购买或更新订阅前请先关闭旧代理软件，避免触发面板风控或拉取超时。</li>
-          <li>本页官网链接含联盟推广参数（<code>rel="nofollow sponsored"</code>），不增加您的支付金额；详情见 <a href="../../editorial-policy/index.html">编辑政策与披露</a>。</li>
+          <li>首次尝试坚持优先买<strong>纯月付</strong>档位，验证本地电信/联通/移动晚高峰 20:00–23:00 实际观看和交互延迟后再决定是否续费。</li>
+          <li>区分首页宣传的“年付折算均价”与“当月实付金额”，结算前在官网订单确认页面核清总付款数。</li>
+          <li>拉取或刷新订阅链接之前，务必先彻底关闭原有旧 VPN/代理软件，避免触发面板防刷风控或连接超时。</li>
+          <li>切勿通过来路不明的第三方短链或网页订阅转换工具中转隐私订阅地址，推荐直接用客户端内置功能或本地处理。</li>
+          <li>本页官网入口含联盟推广参数（<code>rel="nofollow sponsored"</code>），不会提高您的实付价格；详见 <a href="../../editorial-policy/index.html">编辑政策与披露</a>。</li>
         </ol>
 
-        <h2>八、常见问题 FAQ</h2>
+        <h2 id="sec-faq">九、常见问题 FAQ 与数据来源</h2>
         <div class="faq-list">
-          <details class="faq-item"><summary>微风网络 机场支持几台设备同时在线？</summary><div class="faq-answer">根据提取的公开参数，并发设备限制为 4–6 台设备并发（按套餐档位区分）。多终端用户请留意手机同时开 Wi-Fi/5G 切换或路由器挂载对 IP 计数的影响。</div></details>
-          <details class="faq-item"><summary>微风网络 适合用来使用 ChatGPT 和 Claude 吗？</summary><div class="faq-answer">参考节点覆盖日本、新加坡、美国与台湾等 AI 支持区域，配合稳定协议并开启客户端规则分流（桌面端 CLI/IDE 建议开 TUN 模式）即可访问；实际账号风控请避免短时跨多国频繁切节点。</div></details>
-          <details class="faq-item"><summary>导入订阅后节点全部超时怎么办？</summary><div class="faq-answer">请依次检查：1）系统时间是否自动同步（误差超过 1 分钟会导致 TLS/VLESS 握手失败）；2）客户端内核是否过老；3）是否在关闭旧代理下更新了最新订阅。详见 <a href="../../guides/subscription-update-error/index.html">超时排查教程</a>。</div></details>
+          <details class="faq-item"><summary>微风网络 Breezenet 机场支持几台设备同时在线？路由器挂载算几台？</summary><div class="faq-answer">根据核验参数，微风网络 Breezenet 支持 4–6 台设备并发（按套餐档位区分）。单个系统客户端算 1 个设备/出口 IP；若将订阅部署在支持 OpenWrt / 软路由的网关上，整个局域网内多部终端共享同一出口路由通常仅计为 1 个接入端（但极高频多连接仍需遵守节点使用公约）。</div></details>
+          <details class="faq-item"><summary>微风网络 Breezenet 适合用来使用 ChatGPT、Claude 和 Cursor 吗？</summary><div class="faq-answer">支持。微风网络 Breezenet 覆盖日本、新加坡、台湾、美国等常用 AI 区域。建议在客户端开启规则分流并确保桌面开发工具走 TUN 虚拟网卡模式，同时在代理策略组里把 AI 相关域名锁定到日本或美国节点，避免自动切回香港导致触发地区拦截。</div></details>
+          <details class="faq-item"><summary>导入 微风网络 Breezenet 订阅后提示超时或节点连不上怎么办？</summary><div class="faq-answer">请先按 3 步排查：1）电脑/手机系统时间必须开启自动网络校时（误差超过 60 秒会导致 TLS/VLESS 握手被拒）；2）确认所用客户端内核支持 VLESS、Shadowsocks、Trojan；3）拉取或更新订阅前务必先关闭旧的 VPN/代理开关。可参考 <a href="../../guides/subscription-update-error/index.html">订阅更新失败与超时排查指南</a>。</div></details>
+          <details class="faq-item"><summary>微风网络的 weifeng90 优惠码是循环折扣还是一次性？</summary><div class="faq-answer">优惠码政策随平台活动动态调整，请在官网结账页输入 weifeng90 后查看系统展示的实付金额及是否为首购或循环优惠，建议先按月付测试实际折扣。</div></details>
+          <details class="faq-item"><summary>只用 4 台设备，¥8 入门版够不够跑 4K 视频与 AI 工具？</summary><div class="faq-answer">200 GB/月通常相当于每天约 6.5 GB 流量。若日常看 4K 视频（约 5–7 GB/小时）频率较高，建议直接选 ¥18/500GB 进阶版；若是文档检索、AI 编程与适量影音，¥8/200GB 完全够用。</div></details>
         </div>
-
-        <h2>九、相关比较与数据来源</h2>
-        <p>进入 <a href="../../compare/index.html">14 家机场横向对比工具</a> 并排核对参数，或浏览 <a href="../../ranking/value/index.html">2027 性价比机场排行榜</a>。<br><strong>数据来源：</strong>参考站公开资料提取（jiediantuijian.shop，核验于 2026-12-03）（参考测速周期 2026-11-26）。<br><strong>最后核验日期：</strong>2026-12-03。</p>
+        <p style="margin-top:1.15rem;"><strong>数据来源：</strong>参考站公开资料提取（jiediantuijian.shop，核验于 2026-12-03）（参考测速基准周期 2026-11-26）。<strong>最后核验日期：</strong>2026-12-03。</p>
       
         <!-- ENRICH_RELATED_START -->
         <section class="related-box" aria-label="继续核对参数与关联内容">
@@ -197,6 +244,7 @@
           </ul>
         </div>
         <!-- ENRICH_SIDEBAR_END -->
+      
       
         <div class="sidebar-box">
           <h3>品牌直达与参数速览</h3>

@@ -835,6 +835,56 @@ tbody tr:hover { background: var(--bg-tint); }
 .search-item-title { font-weight: 600; margin-bottom: 0.2rem; }
 .search-item-desc { font-size: 0.82rem; color: var(--text-muted); }
 
+/* In-Page Quick TOC & Brand KPI Strip */
+.toc-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.7rem 0.9rem;
+  margin: 1rem 0 1.35rem;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+}
+.toc-strip-label {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-right: 0.25rem;
+}
+.toc-strip a {
+  padding: 0.12rem 0.45rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+.toc-strip a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem;
+  margin: 1rem 0 1.35rem;
+}
+@media (min-width: 640px) {
+  .kpi-strip { grid-template-columns: repeat(4, 1fr); }
+}
+.kpi-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-top: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.8rem;
+}
+.kpi-label { font-size: 0.74rem; color: var(--text-muted); margin-bottom: 0.2rem; }
+.kpi-val { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+
 /* Related Reading & Sequential Pager Navigation */
 .related-box {
   margin-top: 2rem;
